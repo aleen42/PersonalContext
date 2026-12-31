@@ -1,5 +1,8 @@
 .idea
 
+dist
+node_modules
+
 ## Skills Indexes
 skills/index.md
 
@@ -8,6 +11,7 @@ skills/anthropics-*
 skills/superpowers-*
 skills/who-is-actor
 skills/fireworks-tech-graph
+skills/excalidraw-diagram-skill/viewer
 
 ## Private Skills
 skills/cm-*
